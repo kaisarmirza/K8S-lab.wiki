@@ -16,7 +16,7 @@ Explanation of optional parameters:
 Customize these parameters based on your specific networking requirements and infrastructure setup. Replace placeholders like VYOS_ROUTER_IP, VYOS_AS_NUMBER, NODE_IP_ADDRESS, 
 and others with your actual configuration details.
 
-Apply this configuration using kubectl apply -f your-config-file.yaml after you've saved it to a YAML file. 
+Apply this configuration using **kubectl apply -f your-config-file.yaml** after you've saved it to a YAML file. 
 Adjust the settings as per your network topology and preferences to ensure proper BGP peering between Calico and the VyOS router.
 
 ## Kube-router configuration
