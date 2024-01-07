@@ -22,15 +22,16 @@ Adjust the settings as per your network topology and preferences to ensure prope
 ## Kube-router configuration
 Explanation of some optional parameters:
 
---run-firewall: Disables the internal firewall managed by kube-router.
---enable-ipv4 and --enable-ipv6: Enable or disable support for IPv4 and IPv6 respectively.
---ip-masq: Enable or disable IP masquerade.
---bgp-address-families: Specifies BGP address families to use (e.g., ipv4-ucast, ipv6-ucast).
---cluster-as: Set the BGP AS number for the Kubernetes cluster.
---node-as: Set the BGP AS number for the node.
---peer-router-ips: Specifies the IP addresses of BGP peers (replace with your peers' IPs).
---bgp-tolerance-timeout, --bgp-hold-time, --bgp-keepalive-time: Adjust BGP timers as needed.
---enable-external-ips: Enables support for external IPs.
+* --run-firewall: Disables the internal firewall managed by kube-router.
+* --enable-ipv4 and --enable-ipv6: Enable or disable support for IPv4 and IPv6 respectively.
+* --ip-masq: Enable or disable IP masquerade.
+* --bgp-address-families: Specifies BGP address families to use (e.g., ipv4-ucast, ipv6-ucast).
+* --cluster-as: Set the BGP AS number for the Kubernetes cluster.
+* --node-as: Set the BGP AS number for the node.
+* --peer-router-ips: Specifies the IP addresses of BGP peers (replace with your peers' IPs).
+* --bgp-tolerance-timeout, --bgp-hold-time, --bgp-keepalive-time: Adjust BGP timers as needed.
+* --enable-external-ips: Enables support for external IPs.
+
 Customize these parameters based on your network topology, AS numbers, IP addresses, and other specific configurations. Replace placeholders like VYOS_ROUTER_IP, KUBE_API_SERVER_URL, and others with your actual details.
 
 Apply this configuration as a DaemonSet in the kube-system namespace using kubectl apply -f your-config-file.yaml. Adapt the settings to your infrastructure to ensure proper BGP peering between Kube-router and your routers.
